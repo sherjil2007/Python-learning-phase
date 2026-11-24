@@ -7,6 +7,14 @@
 # print(even)
 #----------------------------------------------------------------------------------------
 
-lsit = print(list(range(1000)))
-odd = print(list(range(1,100,2)))
-even = print(list(range(0,100,2)))
+# lsit = print(list(range(1000)))
+# odd = print(list(range(1,100,2)))
+# even = print(list(range(0,100,2)))
+
+number=list(range(1000))
+odd=list(range(1,100,2))
+even=list(range(0,100,2))
+
+print(number[23])  # it show the index of the list on 23 index
+print(odd[19])
+print(even[12])
