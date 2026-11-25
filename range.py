@@ -18,3 +18,5 @@ even=list(range(0,100,2))
 print(number[23])  # it show the index of the list on 23 index
 print(odd[19])
 print(even[12])
+print(even.index(39))
+print(odd.index(24))
