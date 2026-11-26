@@ -20,8 +20,8 @@ c = int(input("marks in third subject: "))
 total = a+b+c
 average = (total)/3
 percentage = ((total/300)*100)
-print(total)
-print(average)
-print(percentage)
+print(f'Total marks = {total}')
+print(f'Average = {average}')
+print(f'Percentage = {percentage}')
 
 
