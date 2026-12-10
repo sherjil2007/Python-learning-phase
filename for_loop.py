@@ -65,11 +65,11 @@
 
 # # # creating tables using input from the users
 
-# # num =int(input("please enter the number want to create a table for it. "))
-# # print("=========================")
-# # print(f'this is the table of {num}')
-# # for j in range(1,11):  
-# #         print(f'{num}*{j}={num*j}')
+num =int(input("please enter the number want to create a table for it. "))
+print("=========================")
+print(f'this is the table of {num}')
+for j in range(1,11):  
+        print(f'{num}*{j}={num*j}')
 # # print("=========================")
 
 # # x = tuple(list(range(10)))
