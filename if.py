@@ -1,5 +1,7 @@
 # If statment 
 
+
+
 name = input("hello, please enter your name. ")
 marks = int(input("please enter your marks out of 500: "))
 passing_marks =350
@@ -14,6 +16,3 @@ else:
     print("Please try again ")
     
 print(f'best luck Mr.{name}')
-        
-
- 
