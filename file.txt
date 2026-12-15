@@ -1,0 +1,16 @@
+Python file handling is an important concept that allows programmers to store, read, update,
+and manage data in files permanently. Unlike variables, which usually store data temporarily
+while a program is running, files allow us to save information so that it can be accessed 
+later, even after closing the program. Python provides a built-in function called `open()` to work 
+with files. To read data from a file, we use read mode (`"r"`), which allows Python to access the existing 
+content of a file without changing it. For example, we can use `open("data.txt", "r")` to open a text file named 
+`data.txt`. After opening the file, we can use different methods to read its contents. The `read()` method reads the
+entire content of a file and returns it as a string, while the `readline()` method reads only one line at a time. 
+Another useful method is `readlines()`, which reads all the lines from a file and returns them as a list. We can 
+also use a `for` loop to read a file line by line, which is especially useful when working with files containing a
+large amount of information. Python also provides a convenient way to open files using the `with open()` statement, which
+automatically closes the file after the required operations are completed. This approach makes programs
+cleaner, safer, and easier to manage. File reading is commonly used in real-world applications such as reading student
+records, employee information, customer details, reports, configuration settings, and other stored data. 
+By learning how to read data from files, programmers can build applications that access previously saved information
+instead of asking users to enter the same data every time the program runs.
