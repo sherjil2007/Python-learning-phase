@@ -104,3 +104,18 @@
 # print(f"The factorial of {num} is {result}")
 
 
+#           Os Read file and folder Exercise 1 using Walk Generator
+
+
+import os
+a= os.walk('C:\python')
+for roots,direct,files, in a:
+    for i in direct:
+        print(i)
+        for j in roots:
+            print(j) 
+    if '.py' in files:
+        print(i)
+    # print(i)
+
+    
